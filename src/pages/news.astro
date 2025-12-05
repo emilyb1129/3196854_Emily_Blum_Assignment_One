@@ -1,0 +1,26 @@
+---
+import MainLayout from "../layouts/Layout.astro";
+import "../pages/style.css";
+import { getCollection } from "astro:content";
+
+const posts = await getCollection("posts");
+---
+
+<MainLayout title="News - Tom Tom Club">
+    <h2>Latest News and Updates</h2>
+
+    <p>Read the latest stories, history, and updates about Tom Tom Club</p>
+    
+    <ul>
+      <li>
+		<a href="/posts/post1">"The Origins of Tom Tom Club"</a>
+		</li>
+	  <li>	
+		<a href="/posts/post2">"The Making of Genius of Love"</a>
+	  </li>
+	  <li>
+		<a href="/posts/post3">"Tom Tom Club's Influence on Modern Music"</a>
+	  </li>
+    </ul>
+  
+</MainLayout>

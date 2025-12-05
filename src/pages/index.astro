@@ -1,11 +1,15 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import MainLayout from "../layouts/Layout.astro";
+import "../pages/style.css";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<MainLayout title="Home - Tom Tom Club">
+	<h2>Welcome to the Tom Tom Club Fan Site</h2>
+
+	<p>This cite celebrates the iconic new wave group <strong>Tom Tom Club</strong>, formed by Tina Weymouth and Chris Frantz of Talking Heads.
+	Known for their playful rhythms and experimental pop sound, the band continues to influence generations of artists.</p>
+
+	<img src="/images/art.jpg" alt="Albulm Cover" style="width:400px; border-radius:10px; margin-top:20px;" />
+  
+</MainLayout>
+

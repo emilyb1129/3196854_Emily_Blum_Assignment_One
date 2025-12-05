@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import "../blog.css";
+
+const { title, date, author } = Astro.props;
+---
+
+<Layout title={title}>
+  <article class="blog-article">
+    <div class="article-header">
+      <span class="date">{date}</span>
+      <span class="author">{author}</span>
+    </div>
+
+    <div class="article-content">
+      <slot />
+    </div>
+  </article>
+</Layout>
+
+

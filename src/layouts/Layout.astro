@@ -1,22 +1,49 @@
-<!doctype html>
+---
+const { title } = Astro.props;
+---
+
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="generator" content={Astro.generator} />
+  <title>{title}</title>
+  <slot name="extra" />
+</head>
+<body>
+
+  <header>
+    <div class="title">
+      <h1>Tom Tom Club Fan Site</h1>
+      <p>Celebrating the music, creativity, and history of Tom Tom Club </p>
+    </div>
+   
+	<nav>
+     <a href="/">Home</a> |
+	 <a href="/about">About</a> |
+	 <a href="/news">News</a> |
+	 <a href="/playlist">Playlist</a>
+    </nav>
+  </header>
+
+  <main>
+    <slot  />
+  </main>
+
+  <footer>
+    <p>2025 Tom Tom Club Fan Site</p>
+    <p>Created for Web Frameworks Assignment One</p>
+  </footer>
+
+</body>
 </html>
 
 <style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
 </style>

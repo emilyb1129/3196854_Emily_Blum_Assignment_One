@@ -1,0 +1,21 @@
+---
+import MainLayout from "../layouts/Layout.astro";
+import "../pages/style.css";
+---
+
+<MainLayout title="Playlist - Tom Tom Club">
+
+  <h2>Tom Tom Club Playlist</h2>
+
+  <ul id="songList"></ul>
+
+  <button id="shuffleBtn">Shuffle</button>
+
+  <form id="songForm">
+    <input id="newSong" type="text" placeholder="Add a new song" />
+    <button type="submit">Add Song</button>
+  </form>
+
+  <script type="module" src="/playlist.js" client:load></script>
+
+</MainLayout>
